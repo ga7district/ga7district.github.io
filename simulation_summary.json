@@ -6,13 +6,13 @@
     "rep_seats": 212
   },
   "simulation": {
-    "dem_mean": 222.927,
+    "dem_mean": 222.768,
     "dem_median": 223.0,
-    "dem_std": 4.672223346544983,
-    "dem_min": 206,
+    "dem_std": 4.710220377009976,
+    "dem_min": 209,
     "dem_max": 238,
-    "dem_majority_pct": 87.6,
-    "rep_majority_pct": 12.400000000000006,
+    "dem_majority_pct": 87.7,
+    "rep_majority_pct": 12.299999999999997,
     "percentiles": {
       "5": 215,
       "10": 217,
